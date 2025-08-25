@@ -1,0 +1,1079 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Traffic' inline='true' name='federated.1hsg4et0m31u3j1ccobv31ics0cf' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Traffic' name='textscan.1q8wxlp1yhgi64103s1mz0hxoam2'>
+            <connection class='textscan' directory='/Users/jarredlatouf/Desktop/archive' filename='Traffic.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation join='inner' type='join'>
+          <clause type='join'>
+            <expression op='='>
+              <expression op='[Traffic.csv].[BikeCount]' />
+              <expression op='[TrafficTwoMonth.csv].[BikeCount]' />
+            </expression>
+          </clause>
+          <relation connection='textscan.1q8wxlp1yhgi64103s1mz0hxoam2' name='Traffic.csv' table='[Traffic#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_CA' separator=','>
+              <column datatype='string' name='Time' ordinal='0' />
+              <column datatype='integer' name='Date' ordinal='1' />
+              <column datatype='string' name='Day of the week' ordinal='2' />
+              <column datatype='integer' name='CarCount' ordinal='3' />
+              <column datatype='integer' name='BikeCount' ordinal='4' />
+              <column datatype='integer' name='BusCount' ordinal='5' />
+              <column datatype='integer' name='TruckCount' ordinal='6' />
+              <column datatype='integer' name='Total' ordinal='7' />
+              <column datatype='string' name='Traffic Situation' ordinal='8' />
+            </columns>
+          </relation>
+          <relation connection='textscan.1q8wxlp1yhgi64103s1mz0hxoam2' name='TrafficTwoMonth.csv' table='[TrafficTwoMonth#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_CA' separator=','>
+              <column datatype='string' name='Time' ordinal='0' />
+              <column datatype='integer' name='Date' ordinal='1' />
+              <column datatype='string' name='Day of the week' ordinal='2' />
+              <column datatype='integer' name='CarCount' ordinal='3' />
+              <column datatype='integer' name='BikeCount' ordinal='4' />
+              <column datatype='integer' name='BusCount' ordinal='5' />
+              <column datatype='integer' name='TruckCount' ordinal='6' />
+              <column datatype='integer' name='Total' ordinal='7' />
+              <column datatype='string' name='Traffic Situation' ordinal='8' />
+            </columns>
+          </relation>
+        </relation>
+        <cols>
+          <map key='[BikeCount (TrafficTwoMonth.csv)]' value='[TrafficTwoMonth.csv].[BikeCount]' />
+          <map key='[BikeCount]' value='[Traffic.csv].[BikeCount]' />
+          <map key='[BusCount (TrafficTwoMonth.csv)]' value='[TrafficTwoMonth.csv].[BusCount]' />
+          <map key='[BusCount]' value='[Traffic.csv].[BusCount]' />
+          <map key='[CarCount (TrafficTwoMonth.csv)]' value='[TrafficTwoMonth.csv].[CarCount]' />
+          <map key='[CarCount]' value='[Traffic.csv].[CarCount]' />
+          <map key='[Date (TrafficTwoMonth.csv)]' value='[TrafficTwoMonth.csv].[Date]' />
+          <map key='[Date]' value='[Traffic.csv].[Date]' />
+          <map key='[Day of the week (TrafficTwoMonth.csv)]' value='[TrafficTwoMonth.csv].[Day of the week]' />
+          <map key='[Day of the week]' value='[Traffic.csv].[Day of the week]' />
+          <map key='[Time (TrafficTwoMonth.csv)]' value='[TrafficTwoMonth.csv].[Time]' />
+          <map key='[Time]' value='[Traffic.csv].[Time]' />
+          <map key='[Total (TrafficTwoMonth.csv)]' value='[TrafficTwoMonth.csv].[Total]' />
+          <map key='[Total]' value='[Traffic.csv].[Total]' />
+          <map key='[Traffic Situation (TrafficTwoMonth.csv)]' value='[TrafficTwoMonth.csv].[Traffic Situation]' />
+          <map key='[Traffic Situation]' value='[Traffic.csv].[Traffic Situation]' />
+          <map key='[TruckCount (TrafficTwoMonth.csv)]' value='[TrafficTwoMonth.csv].[TruckCount]' />
+          <map key='[TruckCount]' value='[Traffic.csv].[TruckCount]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Traffic.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_CA&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[TrafficTwoMonth.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_CA&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Time</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Time]</local-name>
+            <parent-name>[Traffic.csv]</parent-name>
+            <remote-alias>Time</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Date]</local-name>
+            <parent-name>[Traffic.csv]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Day of the week</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Day of the week]</local-name>
+            <parent-name>[Traffic.csv]</parent-name>
+            <remote-alias>Day of the week</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CarCount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CarCount]</local-name>
+            <parent-name>[Traffic.csv]</parent-name>
+            <remote-alias>CarCount</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BikeCount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[BikeCount]</local-name>
+            <parent-name>[Traffic.csv]</parent-name>
+            <remote-alias>BikeCount</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BusCount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[BusCount]</local-name>
+            <parent-name>[Traffic.csv]</parent-name>
+            <remote-alias>BusCount</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TruckCount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[TruckCount]</local-name>
+            <parent-name>[Traffic.csv]</parent-name>
+            <remote-alias>TruckCount</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total]</local-name>
+            <parent-name>[Traffic.csv]</parent-name>
+            <remote-alias>Total</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Traffic Situation</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Traffic Situation]</local-name>
+            <parent-name>[Traffic.csv]</parent-name>
+            <remote-alias>Traffic Situation</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Time</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Time (TrafficTwoMonth.csv)]</local-name>
+            <parent-name>[TrafficTwoMonth.csv]</parent-name>
+            <remote-alias>Time</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Date (TrafficTwoMonth.csv)]</local-name>
+            <parent-name>[TrafficTwoMonth.csv]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Day of the week</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Day of the week (TrafficTwoMonth.csv)]</local-name>
+            <parent-name>[TrafficTwoMonth.csv]</parent-name>
+            <remote-alias>Day of the week</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CarCount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CarCount (TrafficTwoMonth.csv)]</local-name>
+            <parent-name>[TrafficTwoMonth.csv]</parent-name>
+            <remote-alias>CarCount</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BikeCount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[BikeCount (TrafficTwoMonth.csv)]</local-name>
+            <parent-name>[TrafficTwoMonth.csv]</parent-name>
+            <remote-alias>BikeCount</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BusCount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[BusCount (TrafficTwoMonth.csv)]</local-name>
+            <parent-name>[TrafficTwoMonth.csv]</parent-name>
+            <remote-alias>BusCount</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TruckCount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[TruckCount (TrafficTwoMonth.csv)]</local-name>
+            <parent-name>[TrafficTwoMonth.csv]</parent-name>
+            <remote-alias>TruckCount</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total (TrafficTwoMonth.csv)]</local-name>
+            <parent-name>[TrafficTwoMonth.csv]</parent-name>
+            <remote-alias>Total</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Traffic Situation</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Traffic Situation (TrafficTwoMonth.csv)]</local-name>
+            <parent-name>[TrafficTwoMonth.csv]</parent-name>
+            <remote-alias>Traffic Situation</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Bike Count' datatype='integer' name='[BikeCount]' role='measure' type='quantitative' />
+      <column caption='Bus Count' datatype='integer' name='[BusCount]' role='measure' type='quantitative' />
+      <column caption='Car Count' datatype='integer' name='[CarCount]' role='measure' type='quantitative' />
+      <column aggregation='Sum' datatype='integer' name='[Date]' role='dimension' type='ordinal' />
+      <column caption='Truck Count' datatype='integer' name='[TruckCount]' role='measure' type='quantitative' />
+      <column caption='Traffic.csv' datatype='table' name='[__tableau_internal_object_id__].[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/1x/4zmqgpfs1wv61ynd0bdf4y500000gn/T/tableau-temp/#TableauTemp_0z7xxc50p7cf0f1edjd7t1ow4x97.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='08/25/2025 04:30:04 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <cols>
+            <map key='[BikeCount (TrafficTwoMonth.csv)]' value='[Extract].[BikeCount]' />
+            <map key='[BikeCount]' value='[Extract].[BikeCount1]' />
+            <map key='[BusCount (TrafficTwoMonth.csv)]' value='[Extract].[BusCount]' />
+            <map key='[BusCount]' value='[Extract].[BusCount1]' />
+            <map key='[CarCount (TrafficTwoMonth.csv)]' value='[Extract].[CarCount]' />
+            <map key='[CarCount]' value='[Extract].[CarCount1]' />
+            <map key='[Date (TrafficTwoMonth.csv)]' value='[Extract].[Date]' />
+            <map key='[Date]' value='[Extract].[Date1]' />
+            <map key='[Day of the week (TrafficTwoMonth.csv)]' value='[Extract].[Day of the week]' />
+            <map key='[Day of the week]' value='[Extract].[Day of the week1]' />
+            <map key='[Time (TrafficTwoMonth.csv)]' value='[Extract].[Time]' />
+            <map key='[Time]' value='[Extract].[Time1]' />
+            <map key='[Total (TrafficTwoMonth.csv)]' value='[Extract].[Total]' />
+            <map key='[Total]' value='[Extract].[Total1]' />
+            <map key='[Traffic Situation (TrafficTwoMonth.csv)]' value='[Extract].[Traffic Situation]' />
+            <map key='[Traffic Situation]' value='[Extract].[Traffic Situation1]' />
+            <map key='[TruckCount (TrafficTwoMonth.csv)]' value='[Extract].[TruckCount]' />
+            <map key='[TruckCount]' value='[Extract].[TruckCount1]' />
+          </cols>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Time1</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Time]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Time1</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Traffic.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>96</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Date1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Date1</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Traffic.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>31</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Day of the week1</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Day of the week]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Day of the week1</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Traffic.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>CarCount1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[CarCount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>CarCount1</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Traffic.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>195</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>BikeCount1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[BikeCount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>BikeCount1</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Traffic.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>117</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>BusCount1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[BusCount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>BusCount1</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Traffic.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>51</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TruckCount1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[TruckCount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TruckCount1</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Traffic.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>41</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Total1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Total]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Total1</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Traffic.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>324</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Traffic Situation1</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Traffic Situation]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Traffic Situation1</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Traffic.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Time</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Time (TrafficTwoMonth.csv)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Time</remote-alias>
+              <ordinal>9</ordinal>
+              <family>TrafficTwoMonth.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>96</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Date</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Date (TrafficTwoMonth.csv)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Date</remote-alias>
+              <ordinal>10</ordinal>
+              <family>TrafficTwoMonth.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>31</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Day of the week</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Day of the week (TrafficTwoMonth.csv)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Day of the week</remote-alias>
+              <ordinal>11</ordinal>
+              <family>TrafficTwoMonth.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>CarCount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[CarCount (TrafficTwoMonth.csv)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>CarCount</remote-alias>
+              <ordinal>12</ordinal>
+              <family>TrafficTwoMonth.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>196</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>BikeCount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[BikeCount (TrafficTwoMonth.csv)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>BikeCount</remote-alias>
+              <ordinal>13</ordinal>
+              <family>TrafficTwoMonth.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>117</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>BusCount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[BusCount (TrafficTwoMonth.csv)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>BusCount</remote-alias>
+              <ordinal>14</ordinal>
+              <family>TrafficTwoMonth.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>62</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TruckCount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[TruckCount (TrafficTwoMonth.csv)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TruckCount</remote-alias>
+              <ordinal>15</ordinal>
+              <family>TrafficTwoMonth.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>96</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Total</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Total (TrafficTwoMonth.csv)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Total</remote-alias>
+              <ordinal>16</ordinal>
+              <family>TrafficTwoMonth.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>372</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Traffic Situation</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Traffic Situation (TrafficTwoMonth.csv)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Traffic Situation</remote-alias>
+              <ordinal>17</ordinal>
+              <family>TrafficTwoMonth.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Canada&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Traffic.csv' id='Traffic.csv_2ED428D39A504FFCABDB4EB58BB8AACC'>
+            <properties context=''>
+              <relation join='inner' type='join'>
+                <clause type='join'>
+                  <expression op='='>
+                    <expression op='[Traffic.csv].[BikeCount]' />
+                    <expression op='[TrafficTwoMonth.csv].[BikeCount]' />
+                  </expression>
+                </clause>
+                <relation connection='textscan.1q8wxlp1yhgi64103s1mz0hxoam2' name='Traffic.csv' table='[Traffic#csv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_CA' separator=','>
+                    <column datatype='string' name='Time' ordinal='0' />
+                    <column datatype='integer' name='Date' ordinal='1' />
+                    <column datatype='string' name='Day of the week' ordinal='2' />
+                    <column datatype='integer' name='CarCount' ordinal='3' />
+                    <column datatype='integer' name='BikeCount' ordinal='4' />
+                    <column datatype='integer' name='BusCount' ordinal='5' />
+                    <column datatype='integer' name='TruckCount' ordinal='6' />
+                    <column datatype='integer' name='Total' ordinal='7' />
+                    <column datatype='string' name='Traffic Situation' ordinal='8' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.1q8wxlp1yhgi64103s1mz0hxoam2' name='TrafficTwoMonth.csv' table='[TrafficTwoMonth#csv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_CA' separator=','>
+                    <column datatype='string' name='Time' ordinal='0' />
+                    <column datatype='integer' name='Date' ordinal='1' />
+                    <column datatype='string' name='Day of the week' ordinal='2' />
+                    <column datatype='integer' name='CarCount' ordinal='3' />
+                    <column datatype='integer' name='BikeCount' ordinal='4' />
+                    <column datatype='integer' name='BusCount' ordinal='5' />
+                    <column datatype='integer' name='TruckCount' ordinal='6' />
+                    <column datatype='integer' name='Total' ordinal='7' />
+                    <column datatype='string' name='Traffic Situation' ordinal='8' />
+                  </columns>
+                </relation>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Traffic' name='federated.1hsg4et0m31u3j1ccobv31ics0cf' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1hsg4et0m31u3j1ccobv31ics0cf'>
+            <column caption='Car Count' datatype='integer' name='[CarCount]' role='measure' type='quantitative' />
+            <column aggregation='Sum' datatype='integer' name='[Date]' role='dimension' type='ordinal' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[CarCount]' derivation='Sum' name='[sum:CarCount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.1hsg4et0m31u3j1ccobv31ics0cf].[sum:CarCount:qk]</rows>
+        <cols>[federated.1hsg4et0m31u3j1ccobv31ics0cf].[none:Date:ok]</cols>
+      </table>
+      <simple-id uuid='{9E415F52-12C7-4B6A-8C12-B429C8D98C25}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1hsg4et0m31u3j1ccobv31ics0cf].[none:Date:ok]</field>
+            <field>[federated.1hsg4et0m31u3j1ccobv31ics0cf].[none:Day of the week:nk]</field>
+            <field>[federated.1hsg4et0m31u3j1ccobv31ics0cf].[none:Time:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{7230E6B1-1508-4F9F-9BDD-8A4C44D8E8E5}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='384' name='Sheet 1' width='384'>
+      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
+      NbAAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
